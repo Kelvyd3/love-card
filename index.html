@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>какашечки 💙</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: #f7fbff;
+            font-family: Arial, sans-serif;
+
+            color: #35556b;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            text-align: center;
+        }
+
+        /* ПЕРВЫЙ ЭКРАН */
+
+        #start-screen {
+            animation: appear 1.2s ease;
+        }
+
+        .small-text {
+            font-size: 16px;
+            color: #91b8d0;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            font-size: 34px;
+            font-weight: 500;
+            margin-bottom: 35px;
+            color: #47728d;
+        }
+
+        .button {
+            border: none;
+            background: #d9efff;
+            color: #47728d;
+
+            padding: 16px 34px;
+
+            font-size: 18px;
+            font-weight: 500;
+
+            border-radius: 30px;
+
+            cursor: pointer;
+
+            transition: 0.3s ease;
+
+            box-shadow: 0 5px 20px rgba(100, 170, 210, 0.15);
+        }
+
+        .button:hover {
+            background: #c8e8fb;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(100, 170, 210, 0.25);
+        }
+
+        .button:active {
+            transform: translateY(0);
+        }
+
+
+        /* ВТОРОЙ ЭКРАН */
+
+        #letter-screen {
+            display: none;
+            animation: appear 1.2s ease;
+        }
+
+        .letter {
+            background: white;
+
+            padding: 45px;
+
+            border-radius: 25px;
+
+            box-shadow:
+                0 10px 40px rgba(100, 170, 210, 0.12);
+
+            text-align: left;
+
+            line-height: 1.8;
+
+            font-size: 17px;
+
+            color: #496879;
+        }
+
+        .heart {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #8fc8e8;
+        }
+
+        .signature {
+            margin-top: 30px;
+            text-align: right;
+
+            color: #78abc7;
+            font-style: italic;
+        }
+
+
+        /* АНИМАЦИЯ */
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+        /* Чтобы красиво выглядело на телефоне */
+
+        @media (max-width: 600px) {
+
+            .title {
+                font-size: 27px;
+            }
+
+            .letter {
+                padding: 25px;
+                font-size: 16px;
+            }
+
+            .button {
+                font-size: 16px;
+                padding: 14px 28px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+    <!-- ПЕРВЫЙ ЭКРАН -->
+
+    <div id="start-screen">
+
+        <div class="small-text">
+            хихихихиххи
+        </div>
+
+        <div class="title">
+            Жмайте кнопку что бы узнат секретт
+        </div>
+
+        <button class="button" onclick="openLetter()">
+            моей гадости
+        </button>
+
+    </div>
+
+
+    <!-- ВТОРОЙ ЭКРАН -->
+
+    <div id="letter-screen">
+
+        <div class="letter">
+
+            <div class="heart">
+                ♡
+            </div>
+
+            <!-- СЮДА ВСТАВЬ СВОЙ ТЕКСТ -->
+
+            <p>
+                Спасибоб,что вы у меня есть. Я правда считаю,что мне с вами повезло.
+                с тобой я чувствую себя по настоящему счастливой.
+                Я и не знала, что жить бывает так приятно <3
+            </p>
+
+            <p>
+
+            </p>
+
+            <div class="signature">
+                твоя охаёшка ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+    function openLetter() {
+
+        document.getElementById("start-screen").style.display = "none";
+
+        document.getElementById("letter-screen").style.display = "block";
+
+    }
+
+</script>
+
+</body>
+</html>
